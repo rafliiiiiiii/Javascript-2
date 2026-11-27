@@ -48,7 +48,11 @@ function cariTertinggi(rekap) {
 
 function hitungDistribusiGrade(rekap) {
   // TODO: salin dari Lab 1
-  return { A: 0, B: 0, C: 0, D: 0, E: 0 };
+  const hasil = { A: 0, B: 0, C: 0, D: 0, E: 0 };
+  for (const m of rekap) {
+    hasil[m.grade]++;
+  }
+  return hasil;
 }
 
 function cariMahasiswa(rekap, kataKunci) {
