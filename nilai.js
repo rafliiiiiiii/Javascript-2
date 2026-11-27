@@ -17,7 +17,11 @@ function hitungNilaiAkhir(tugas, uts, uas) {
 
 function tentukanGrade(nilai) {
   // TODO: salin dari Lab 1
-  return '?';
+  if (nilai >= 85) return 'A';
+  if (nilai >= 70) return 'B';
+  if (nilai >= 55) return 'C';
+  if (nilai >= 40) return 'D';
+  return 'E';
 }
 
 function buatRekap(daftar) {
