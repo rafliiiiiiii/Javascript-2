@@ -35,7 +35,9 @@ function buatRekap(daftar) {
 
 function hitungRataRata(rekap) {
   // TODO: salin dari Lab 1
-  return 0;
+  if (rekap.length === 0) return 0;
+  const total = rekap.reduce((jumlah, m) => jumlah + m.nilaiAkhir, 0);
+  return Math.round((total / rekap.length) * 100) / 100;
 }
 
 function cariTertinggi(rekap) {
