@@ -57,7 +57,8 @@ function hitungDistribusiGrade(rekap) {
 
 function cariMahasiswa(rekap, kataKunci) {
   // TODO: salin dari Lab 1
-  return rekap;
+  const kata = (kataKunci ?? '').trim().toLowerCase();
+  return rekap.filter((m) => m.nama.toLowerCase().includes(kata));
 }
 
 // ---- Sudah jadi: validasi input mahasiswa baru (dipakai sebelum memanggil api.js) ----
