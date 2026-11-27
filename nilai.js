@@ -11,7 +11,8 @@
 
 function hitungNilaiAkhir(tugas, uts, uas) {
   // TODO: salin dari Lab 1
-  return 0;
+  const nilai = tugas * 0.3 + uts * 0.3 + uas * 0.4;
+  return Math.round(nilai * 100) / 100;
 }
 
 function tentukanGrade(nilai) {
