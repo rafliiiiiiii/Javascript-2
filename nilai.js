@@ -26,7 +26,11 @@ function tentukanGrade(nilai) {
 
 function buatRekap(daftar) {
   // TODO: salin dari Lab 1 (map + spread, tambah nilaiAkhir, grade, lulus)
-  return daftar;
+  return daftar.map((m) => {
+    const nilaiAkhir = hitungNilaiAkhir(m.tugas, m.uts, m.uas);
+    const grade = tentukanGrade(nilaiAkhir);
+    return { ...m, nilaiAkhir, grade, lulus: nilaiAkhir >= 55 };
+  });
 }
 
 function hitungRataRata(rekap) {
