@@ -42,7 +42,8 @@ function hitungRataRata(rekap) {
 
 function cariTertinggi(rekap) {
   // TODO: salin dari Lab 1. Tambahkan: jika rekap kosong -> return null
-  return null;
+  if (rekap.length === 0) return null;
+  return rekap.reduce((max, m) => (m.nilaiAkhir > max.nilaiAkhir ? m : max)) ;
 }
 
 function hitungDistribusiGrade(rekap) {
