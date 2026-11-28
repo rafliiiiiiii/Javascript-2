@@ -25,6 +25,13 @@ async function muatData() {
   //  3. panggil tampilkan()
   //  Bungkus dengan try/catch; di catch panggil
   //  tampilkanPesan(`Gagal memuat data: ${err.message}`, 'error')
+  try {
+    const daftar = await ambilMahasiswa();
+    semuaData = buatRekap(daftar);
+    tampilkan();
+  } catch (err) {
+    tampilkanPesan(`Gagal memuat data: ${err.message}`, 'error');
+  }
 }
 
 // Sudah jadi: menampilkan tabel (hasil pencarian) + statistik (seluruh data)
